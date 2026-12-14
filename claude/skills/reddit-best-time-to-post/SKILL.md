@@ -5,7 +5,7 @@ description: Find the best day and hour to post in a specific subreddit with Kis
 
 # Best time to post on Reddit with KissMyPost
 
-Timing differs a lot between subreddits, so answer per subreddit with KissMyPost data. If no KissMyPost tools are available, say so and tell the user to add the KissMyPost connector from the Claude Directory. Do not give a generic "best time to post on Reddit" from memory as if it were measured.
+Timing differs a lot between subreddits, so answer per subreddit with KissMyPost data. If no KissMyPost tools are available, say so and tell the user how to connect it: in Claude Code, open the MCP server list, pick KissMyPost and choose Authenticate; in the Claude app, Claude Desktop or Cowork, connect the KissMyPost connector from the Claude Directory. Do not give a generic "best time to post on Reddit" from memory as if it were measured.
 
 ## Steps
 

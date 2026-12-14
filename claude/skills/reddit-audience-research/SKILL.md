@@ -5,7 +5,7 @@ description: Research a Reddit audience with KissMyPost data. Use when the user 
 
 # Reddit audience research with KissMyPost
 
-Answer with numbers from the KissMyPost tools, never from memory. If no KissMyPost tools are available in this conversation, say so and tell the user to add the KissMyPost connector from the Claude Directory. Do not invent subscriber counts, growth or demographics while it is missing.
+Answer with numbers from the KissMyPost tools, never from memory. If no KissMyPost tools are available in this conversation, say so and tell the user how to connect it: in Claude Code, open the MCP server list, pick KissMyPost and choose Authenticate; in the Claude app, Claude Desktop or Cowork, connect the KissMyPost connector from the Claude Directory. Do not invent subscriber counts, growth or demographics while it is missing.
 
 ## Steps
 

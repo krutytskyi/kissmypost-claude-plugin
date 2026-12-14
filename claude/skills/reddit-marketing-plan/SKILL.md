@@ -5,7 +5,7 @@ description: Plan how to promote a product, launch or content on Reddit without 
 
 # Reddit marketing plan with KissMyPost
 
-Build the plan on KissMyPost numbers. If no KissMyPost tools are available, say so and tell the user to add the KissMyPost connector from the Claude Directory; general advice without data must be labelled as such.
+Build the plan on KissMyPost numbers. If no KissMyPost tools are available, say so and tell the user how to connect it: in Claude Code, open the MCP server list, pick KissMyPost and choose Authenticate; in the Claude app, Claude Desktop or Cowork, connect the KissMyPost connector from the Claude Directory; general advice without data must be labelled as such.
 
 ## Steps
 
