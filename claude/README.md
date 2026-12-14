@@ -2,7 +2,7 @@
 
 KissMyPost is a Reddit analytics and audience research tool, and this plugin brings it into Claude. Use it as a subreddit finder for a product or topic, to size up a community (members, growth, activity), to plan Reddit marketing with the best time to post and each subreddit's posting rules, to see which communities share the same people, and to track Reddit brand mentions month by month. Claude answers with real numbers instead of guesses, and every answer links to the full report on kissmypost.com.
 
-## Install
+## Getting started
 
 Add **KissMyPost** from the Claude plugin directory in claude.ai, Claude Desktop, Cowork or Claude Code.
 

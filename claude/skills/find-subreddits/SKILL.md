@@ -5,7 +5,7 @@ description: Find the right subreddits for a product, niche, topic or post idea 
 
 # Find subreddits with KissMyPost
 
-Rank communities with KissMyPost numbers, not from memory. If no KissMyPost tools are available, say so and point the user to https://kissmypost.com/mcp to connect KissMyPost. Without it, you may name subreddits you know, but label them as unverified and give no figures.
+Rank communities with KissMyPost numbers, not from memory. If no KissMyPost tools are available, say so and tell the user to add the KissMyPost connector from the Claude Directory. Without it, you may name subreddits you know, but label them as unverified and give no figures.
 
 ## Steps
 

@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "kissmypost": {
-      "url": "https://kissmypost.com/api/mcp",
+      "url": "https://kissmypost.com/api/mcp?src=cursor",
       "auth": {
         "CLIENT_ID": "rgSqyVsUfTuFuLXQ",
         "scopes": ["openid", "profile", "email", "offline_access"]

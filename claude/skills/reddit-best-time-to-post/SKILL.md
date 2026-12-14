@@ -5,7 +5,7 @@ description: Find the best day and hour to post in a specific subreddit with Kis
 
 # Best time to post on Reddit with KissMyPost
 
-Timing differs a lot between subreddits, so answer per subreddit with KissMyPost data. If no KissMyPost tools are available, say so and point the user to https://kissmypost.com/mcp to connect KissMyPost. Do not give a generic "best time to post on Reddit" from memory as if it were measured.
+Timing differs a lot between subreddits, so answer per subreddit with KissMyPost data. If no KissMyPost tools are available, say so and tell the user to add the KissMyPost connector from the Claude Directory. Do not give a generic "best time to post on Reddit" from memory as if it were measured.
 
 ## Steps
 

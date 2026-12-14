@@ -2,7 +2,7 @@
   "mcpServers": {
     "kissmypost": {
       "type": "http",
-      "url": "https://kissmypost.com/api/mcp"
+      "url": "https://kissmypost.com/api/mcp?src=claude-code-plugin"
     }
   }
 }

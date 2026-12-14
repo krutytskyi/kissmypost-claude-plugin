@@ -5,7 +5,7 @@ description: Measure how often Reddit mentions or links to a brand, product, com
 
 # Reddit brand mentions with KissMyPost
 
-Use KissMyPost counts, never estimates from memory. If no KissMyPost tools are available, say so and point the user to https://kissmypost.com/mcp to connect KissMyPost.
+Use KissMyPost counts, never estimates from memory. If no KissMyPost tools are available, say so and tell the user to add the KissMyPost connector from the Claude Directory.
 
 ## Pick the right measure
 
