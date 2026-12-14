@@ -4,7 +4,7 @@ KissMyPost is a Reddit analytics and audience research tool, and this plugin bri
 
 ## Getting started
 
-Add **KissMyPost** from the Claude plugin directory in claude.ai, Claude Desktop, Cowork or Claude Code.
+Find **KissMyPost** in the Claude Directory and turn it on in the Claude app, Claude Desktop, Cowork or Claude Code.
 
 ## What is inside
 
@@ -23,7 +23,7 @@ The skills are plain instruction files with no scripts.
 
 ## Sign-in
 
-The server needs a free KissMyPost account. In claude.ai, Claude Desktop and Cowork, sign in when Claude asks to connect KissMyPost. In Claude Code, run `/mcp`, pick the KissMyPost server and choose **Authenticate**; a browser window opens for sign-in. Other ways to connect are described at https://kissmypost.com/mcp.
+The server needs a free KissMyPost account. In claude.ai, Claude Desktop and Cowork, sign in when Claude asks to connect KissMyPost. In Claude Code, open the MCP server list, pick KissMyPost and choose **Authenticate**; a browser window opens for sign-in. Other ways to connect are described at https://kissmypost.com/mcp.
 
 Try:
 - "Which subreddits should I post my SaaS launch in?"
